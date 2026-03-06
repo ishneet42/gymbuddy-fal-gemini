@@ -1,0 +1,12 @@
+venv/
+node_modules/
+__pycache__/
+.env
+*.pyc
+cert.pem
+key.pem
+/tmp/
+trainer_2d.png
+mask.png
+.DS_Store
+.claude/
